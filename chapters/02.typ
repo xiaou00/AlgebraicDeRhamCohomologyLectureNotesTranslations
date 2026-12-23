@@ -18,8 +18,8 @@
 
 #definition[
   设 $R$ 为环. $Dcat(R)$ 是一个具有任意余极限的稳定 $oo$-范畴. 作为余完备的稳定 $oo$-范畴, 它由一个指定的#term("紧对象", "compact object") $gen$ 生成. 此外, 给定一个环同构
-  $ pi_0 Map(gen, gen) simeq R^opp, $
-  且对任意 $d in ZZ without {0}$, 均有 $pi_0 Map(Sigma^d gen, gen) = 0$.
+  $ pi_0Map(gen, gen) simeq R^opp, $
+  且对任意 $d in ZZ without {0}$, 均有 $pi_0Map(Sigma^d gen, gen) = 0$.
 ] <def-derived-infinity-category>
 
 我们不妨逐一解释上述条件. 所谓#term[稳定 $oo$-范畴][stable $oo$-category], 即一个具有所有推出和拉回的带点 $oo$-范畴 $cal(C)$, 使得#term("悬挂函子", "suspension functor")
@@ -28,7 +28,7 @@ $ Sigma(X) := colim(0 <- X -> 0) $
 $ Omega(X) := lim(0 -> X <- 0) $
 互为拟逆.#footnote[(译注) 原文在 $Omega(X)$ 的定义中也写作 $0 <- X -> 0$. 此处应取 $0 -> X <- 0$ 的极限.] 因此我们也记 $Sigma^(-1) (X) := Omega(X)$, 从而对任意 $d in ZZ$ 都可定义 $Sigma^d (X)$.
 
-由上述公理可以推出 $cal(C)$ 是加性范畴, 尽管这一点并不显然. 关于这一结论以及下文用到的稳定 $oo$-范畴的基本性质, 均可参见 Lurie 的 _Higher Algebra_. 正是由于加性, $pi_0 Map(gen, gen)$ 自然地具有环结构, 因而才谈得上指定它与 $R^opp$ 之间的环同构.
+由上述公理可以推出 $cal(C)$ 是加性范畴, 尽管这一点并不显然. 关于这一结论以及下文用到的稳定 $oo$-范畴的基本性质, 均可参见 Lurie 的 _Higher Algebra_. 正是由于加性, $pi_0Map(gen, gen)$ 自然地具有环结构, 因而才谈得上指定它与 $R^opp$ 之间的环同构.
 
 此外, $cal(C)$ 中的交换方块是拉回方块当且仅当它是推出方块. 由此可见, 稳定性的公理十分对称, 它使得某些有限余极限图表同时也是对偶的有限极限图表. 事实上, 由于任意有限余极限均可由推出及始对象构造, 而任意有限极限均可由拉回及终对象构造, 故在某种意义下, 这两类构造可以相互表出.
 
@@ -47,9 +47,9 @@ $ X -> Y -> Z. $
 $ Y -> Z xto(partial) Sigma X, $
 其复合均典范地同伦于零, 且仍为纤维序列. 特别地, 给定 $X$ 和 $Z$, 形如 $X -> Y -> Z$ 的纤维序列亦称为用 $X$ 对 $Z$ 所作的#term("扩张", "extension"). 这样的扩张由映射 $partial: Z -> Sigma X$ 分类, 取 $partial$ 的纤维即可恢复 $Y$.
 
-对任意 $X, Y in cal(C)$, 记 $[X, Y] := pi_0 Map(X, Y)$. 更一般地, 对任意 $d in ZZ$, 记
+对任意 $X, Y in cal(C)$, 记 $[X, Y] := pi_0Map(X, Y)$. 更一般地, 对任意 $d in ZZ$, 记
 $ [X, Y]_d := [Sigma^d X, Y] simeq [X, Sigma^(-d) Y]. $
-当 $d >= 0$ 时, 还有 $[X, Y]_d simeq pi_d Map(X, Y)$. 由 $cal(C)$ 的加性, 这些都是 Abel 群. 给定纤维序列 $X -> Y -> Z$ 以及任意 $A in cal(C)$, 即得下述两个长正合列
+当 $d >= 0$ 时, 还有 $[X, Y]_d simeq pi_(d)Map(X, Y)$. 由 $cal(C)$ 的加性, 这些都是 Abel 群. 给定纤维序列 $X -> Y -> Z$ 以及任意 $A in cal(C)$, 即得下述两个长正合列
 $ dots.c -> [A, X]_d -> [A, Y]_d -> [A, Z]_d -> [A, X]_(d-1) -> dots.c, $
 $ dots.c -> [X, A]_(d+1) -> [Z, A]_d -> [Y, A]_d -> [X, A]_d -> dots.c . $
 
@@ -71,7 +71,7 @@ $ A -> B plus.o C -> D $
 ] <lem-homology-limits>
 
 #proof[
-  关于积的断言由 $pi_0: cal(S) -> Set$ 与积交换即得, 其中 $cal(S)$ 为空间的 $oo$-范畴. 同理, 由 $gen$ 的紧性以及 $pi_0$ 与滤过余极限交换即得关于滤过余极限的断言. 由于任意直和均可表为有限直和的滤过余极限, 故只需考虑有限直和. 而由加性, 在 $Dcat(R)$ 和 $Mod(R)$ 中有限直和均与有限积一致.
+  称 $oo$-群胚为#term("生象", "anima"), 记其所构成的 $oo$-范畴为 $Ani$. 由 $pi_0: Ani -> Set$ 与积交换即得关于积的断言. 同理, 由 $gen$ 的紧性以及 $pi_0$ 与滤过余极限交换即得关于滤过余极限的断言. 由于任意直和均可表为有限直和的滤过余极限, 故只需考虑有限直和. 而由加性, 在 $Dcat(R)$ 和 $Mod(R)$ 中有限直和均与有限积一致.
 
   对于逆序列 $dots.c -> X_2 -> X_1 -> X_0$, 在一般的 $oo$-范畴中, 利用 Milnor 的望远镜构造可以将其逆极限表为可数积的拉回. 在稳定 $oo$-范畴中, 这等价于给出纤维序列
   $ lim_n X_n -> product_n X_n xto(sigma - 1) product_n X_n, $
@@ -89,7 +89,7 @@ $ A -> B plus.o C -> D $
 
   考虑由满足下述条件的对象 $A$ 所构成的全子范畴 $cal(C) subset Dcat(R)$
   $ Map(Sigma^d A, Z) simeq ast, quad forall d in ZZ. $
-  对上述映射空间取各阶同伦群即知, 这一条件等价于对任意 $d in ZZ$ 均有 $[Sigma^d A, Z] = 0$. 由假设, $gen in cal(C)$.
+  对上述映射生象取各阶同伦群即知, 这一条件等价于对任意 $d in ZZ$ 均有 $[Sigma^d A, Z] = 0$. 由假设, $gen in cal(C)$.
 
   由第一个条件, $cal(C)$ 对任意余极限封闭, 这是因为映入 $Z$ 将余极限变成极限, 而由 $ast$ 构成的图表的极限仍为 $ast$. 由第二个条件及 Mayer-Vietoris 长正合列, $cal(C)$ 对推出和拉回封闭. 因此, $cal(C)$ 是包含 $gen$ 的余完备稳定全子范畴. 由 @def-derived-infinity-category 即知 $cal(C) = Dcat(R)$, 再由 Yoneda 引理即得 $Z simeq 0$.
 ]
@@ -191,7 +191,7 @@ $ dots.c -> tau_(>=n+1) -> tau_(>=n) -> dots.c . $
 
 #proof[
   对任意 $X, Y in Dcat(R)_0$ 及 $d > 0$, 由 @cor-derived-orthogonality 及移位即知
-  $ pi_d Map(X, Y) simeq [Sigma^d X, Y] = 0. $
+  $ pi_(d)Map(X, Y) simeq [Sigma^d X, Y] = 0. $
   故 $Dcat(R)_0$ 等价于一个通常的范畴. 事实上, 它还是一个 Abel 范畴. 对于 $Dcat(R)_0$ 中的映射 $f: X -> Y$, 其核与余核分别为
   $ ker(f) simeq tau_(>=0) fib(f), quad coker(f) simeq tau_(<=0) cofib(f). $
   同时可见 $H_0$ 是正合函子, 且由 @lem-homology-limits 已知它与任意直和交换.

@@ -179,12 +179,12 @@ $ abs(A^bullet): Open(X)^opp -> Dcat(ZZ), quad U |-> abs(A^bullet (U)). $
 关键在于函子 $Ch(ZZ) -> Dcat(ZZ)$ 不保持极限, 故 $abs(A^bullet)$ 未必满足层条件. 于是我们自然会想到对 $abs(A^bullet)$ 作层化. 而在链复形的层面上, 取内射解消所做的恰好就是这件事.
 
 #theorem[
-  设 $A^bullet -> I^bullet$ 为 $A^bullet$ 的一个内射解消, 即从 $A^bullet$ 到下有界内射层复形 $I^bullet$ 的拟同构. 则由此诱导的 $PShv(X; Dcat(ZZ))$ 中的映射 $abs(A^bullet) -> abs(I^bullet)$ 将 $abs(I^bullet)$ 典范地等同于 $abs(A^bullet)$ 的层化.
+  设 $A^bullet -> I^bullet$ 为 $A^bullet$ 的一个内射解消, 即从 $A^bullet$ 到下有界内射层复形 $I^bullet$ 的拟同构. 则由此诱导的 $Pcat(X; Dcat(ZZ))$ 中的映射 $abs(A^bullet) -> abs(I^bullet)$ 将 $abs(I^bullet)$ 典范地等同于 $abs(A^bullet)$ 的层化.
 ] <thm-derived-sheafification>
 
 #block(width: 100%, breakable: false)[
   换言之, 内射解消为下述典范的层化函子提供了一个非典范的模型
-  $ a: PShv(X; Dcat(ZZ)) -> Sh(X; Dcat(ZZ)). $
+  $ a: Pcat(X; Dcat(ZZ)) -> Sh(X; Dcat(ZZ)). $
 ]
 
 特别地, 对于 $A in Sh(X; Ab)$, 计算其层上同调 \"无非\" 是对相应的预层 $abs(A)$ 作层化, 再取整体截面, 即在 $Dcat(ZZ)$ 中有

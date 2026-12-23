@@ -25,6 +25,7 @@
 #let codim = math.op("codim")
 #let im = math.op("im")
 #let Sm = math.sans("Sm")
+#let Pcat = math.sans("P")
 #let PST = math.sans("PST")
 
 #let HTT(section: none) = link("https://www.math.ias.edu/~lurie/papers/HTT.pdf")[[HTT#if section != none [, #section]]]
