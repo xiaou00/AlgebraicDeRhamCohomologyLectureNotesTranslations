@@ -7,6 +7,7 @@
 本笔记是 D. Clausen, _Algebraic de Rham Cohomology_ 讲义的翻译和个人笔记. 翻译使用了 Codex 的模型 GPT 6.3 Astra xhigh, 并由本人进行校对和修改, 并增加了我个人的批注.
 
 #include "chapters/01.typ"
+#include "chapters/02.typ"
 
 #print-terms()
 
