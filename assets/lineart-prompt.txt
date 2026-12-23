@@ -1,0 +1,17 @@
+Hakurei cover line-art variation
+
+Mode: built-in image_gen edit.
+Input: assets/hakurei-character.png (the existing color cutout).
+Output: assets/hakurei-lineart.png (RGBA PNG).
+The color cutout is preserved as a separate asset.
+
+Prompt
+
+Use case: style-transfer.
+Asset type: transparent monochrome line-art illustration for the existing Hakurei book cover.
+Input image 1 is the edit target. Convert this same character illustration into elegant clean ink line art.
+Preserve the exact character, face, expression, pose, proportions, silhouette, crop, large bow, hairstyle, detached sleeves, neck ribbon, skirt, lace and paper streamers. Maintain the same portrait composition and relative scale, so it can replace the original cover artwork without moving the character.
+Render only crisp, delicate warm charcoal/plum ink outlines (approximately #57434A), with subtle line-weight variation: slightly stronger outside contour and fine interior lines. Keep the face expressive and the fabric folds legible. Carefully simplify redundant hair texture and tiny noise into clean intentional strokes suitable for printing at about 116 mm tall. Preserve the important embroidery and zigzag details with fine lines.
+Remove ALL original colors, all flat color fills, all grey shading, gradients, painterly rendering and large black-filled hair or skirt regions. This must be actual refined line art, not a grayscale image or an edge-detection filter. Minimal dark pupils/eyelashes are acceptable, but hair, clothes and skin must remain unfilled.
+The background and the unfilled interior areas must be genuinely transparent alpha. Do not add a white rectangle, checkerboard, solid backdrop, shadow, frame, text, watermark, petals or scenery. Remove disconnected extraction specks.
+Output one high-resolution RGBA PNG of the line drawing. Keep the original framing, with the visible upper thighs at the lower crop; do not invent feet or change the outfit.

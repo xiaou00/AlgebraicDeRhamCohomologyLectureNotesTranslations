@@ -1,0 +1,42 @@
+Hakurei Typst — third-party components
+
+Fonts are copied unchanged from the fonts used by the source book.
+
+Libertinus Serif / Sans / Math
+  Copyright © 2012–2024 The Libertinus Project Authors.
+  SIL Open Font License 1.1; see fonts/licenses/Libertinus-OFL.txt.
+  https://github.com/alerque/libertinus
+
+Source Han Serif CN / Source Han Sans CN
+  Copyright Adobe. SIL Open Font License 1.1.
+  See fonts/licenses/SourceHanSerif-LICENSE.txt and SourceHanSans-LICENSE.txt.
+  https://github.com/adobe-fonts/source-han-serif
+  https://github.com/adobe-fonts/source-han-sans
+
+Latin Modern Mono (lmmono10-regular.otf)
+  Copyright 2003, 2009 B. Jackowski and J. M. Nowacki,
+  on behalf of TeX users groups.
+  GUST Font License, based on LPPL 1.3c or later.
+  The embedded copyright and license metadata are preserved unchanged.
+  Complete original distribution: https://ctan.org/pkg/lm
+  License: https://tug.org/fonts/licenses/GUST-FONT-LICENSE.txt
+  https://www.latex-project.org/lppl/lppl-1-3c.txt
+
+Fletcher 0.5.8 — Joseph Wilson — MIT
+  https://github.com/Jollywatt/typst-fletcher
+  License and complete package sources: vendor/fletcher/.
+  Local change (2026-10-20): src/deps.typ imports the vendored CeTZ module.
+
+CeTZ 0.3.4 — Johannes Wolf, fenjalien — LGPL-3.0-or-later
+  https://github.com/cetz-package/cetz
+  License and complete package sources: vendor/cetz/.
+  Local changes (2026-10-20): package-root imports changed to relative
+  paths; src/deps.typ imports the vendored oxifmt module.
+  Drawing implementation is unchanged. Sources remain editable/replacable.
+
+oxifmt 0.2.1 — PgBiel — MIT-0
+  https://github.com/PgBiel/typst-oxifmt
+  Unchanged package sources and license: vendor/oxifmt/.
+
+Cover artwork and previous image variants were copied unchanged from the
+source project. Its original generation/editing records remain in assets/.

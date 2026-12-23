@@ -1,0 +1,36 @@
+Mode: built-in image_gen, edit.
+Input: assets/hakurei-character.png (edit target).
+Output: assets/hakurei-character-complete.png.
+
+Use case: precise-object-edit.
+Asset type: transparent PNG illustration for an existing Chinese mathematics book cover.
+Input image 1 is the EDIT TARGET. Outpaint the left and right sides of this exact illustration to complete the elements cut off by its canvas edges.
+
+Preserve the character's identity and existing central artwork with very high fidelity: the same face, amber eyes, expression, head angle, pose, body proportions, dark brown hair, large red-and-white bow, red outfit, golden neck ribbon, white detached sleeves, red stitching, white zigzag embroidery, skirt frills, and soft warm watercolor/pencil shading. Do not redesign, recolor, rotate, mirror or re-pose the character.
+
+Expand the canvas horizontally enough to finish the silhouette. Naturally continue the original folds and red stitched borders to finish both white sleeves and their outer cuffs; keep hands hidden inside the sleeves as in the original. Complete the cropped paper streamers at the far left and right with physically plausible continuous zigzag folds and tapered ends. Complete the visible dark rod at the lower left with a simple rounded end, without adding a new object. Complete any tiny clipped bow tip at the top. Ensure the entire lateral silhouette, including sleeve cuffs, all paper ends, the rod and skirt edges, is fully visible with a clean transparent safety margin of at least 4% on the left and right and a small margin above the bow. Preserve the original lower crop through the visible upper thighs; do not invent legs, feet or a full-body pose. A roughly square or slightly wider canvas is appropriate: add side canvas rather than squeezing the drawing.
+
+Background must be genuinely transparent alpha, including gaps between hair, ribbons, sleeves and body. Preserve opaque white fabric and paper. Remove disconnected white/red/gray specks and extraction fringes outside the silhouette. No white rectangle, no checkerboard baked into the image, no cast shadow, no scenery, no foliage, no floating petals, no extra accessories, no lettering or watermark.
+
+Return one high-resolution transparent RGBA PNG. The requested change is completing the clipped edges, not a new interpretation of the illustration.
+
+Cleanup pass
+Input: first outpainting output, exec-ad60881d-332b-4986-af89-24e9eb2e110f.png.
+
+Use case: background-extraction.
+Edit the provided completed illustration with maximum fidelity. Single correction: make it a clean professional transparent cutout and add transparent safety padding.
+Keep the complete character, face, expression, pose, clothing, completed sleeve shapes, all continuous paper ribbons, rod, colors, shading and linework exactly as shown. Do not redraw or redesign.
+Remove ALL disconnected white, red, pink, gray and yellow pixels or speckle clouds from the transparent background, especially inside the large open gaps left and right of the shoulders and sleeves, around the ribbons, and beside the skirt. Remove all bright white/cyan fringes outside the ink contours. These are extraction artifacts, not petals, texture or decoration.
+Every pixel outside the actual contiguous character, paper ribbons and rod must be alpha 0, apart from a clean narrow antialiased silhouette edge. The actual white sleeves, frills and paper must remain solid opaque white/ivory. No holes inside clothing or hair.
+Expand the transparent canvas to leave at least 5% clear safety padding at BOTH side edges and above the hair bow. No sleeve, ribbon tip, rod end or bow may touch a side or the top. Keep the existing thigh crop at the bottom without adding anatomy.
+Return one clean high-resolution RGBA PNG with genuinely transparent background. No opaque background, no checkerboard, no cast shadow, no added elements.
+
+Final selected cleanup pass
+Input: exec-ad60881d-332b-4986-af89-24e9eb2e110f.png.
+Selected output: exec-5fac67cc-1187-4091-90ce-2a7da3ccd414.png.
+Saved unchanged as assets/hakurei-character-complete.png.
+
+Use case: background-extraction. Edit this image, keeping the central character and completed sleeves/ribbons unchanged. This is a FINAL PRODUCTION ALPHA-MATTE REPAIR, not a style change.
+The source contains visible unwanted floating debris. Erase it completely. The large white/red debris patch to the left of the left sleeve, centered around x=350,y=590 in the 1335x1178 source, MUST DISAPPEAR. The large red/white debris cloud behind the right shoulder/sleeve, centered around x=975,y=635, MUST DISAPPEAR. Also erase the isolated specks around x=460,y=290, x=1190,y=970, and every other detached mark in the empty background. None of those specks are part of the costume, ribbons, hair, or intended texture.
+Reconstruct a clean alpha mask tracing ONLY the actual dark outlines of the character, continuous white paper streamers, and the dark rod. Discard background RGB contamination entirely. Outside these objects alpha must be exactly zero. Preserve solid white fabric/paper inside the outlines. Preserve the full newly completed left and right contours.
+Do not copy the ragged transparent border and floating speckle noise from the reference. Clean antialiased silhouette, no white halo, no red halo, no scattered dots. Keep the same face, colors, costume, anatomy, pose, and lower thigh crop. No solid backdrop, no checkerboard, no drop shadow, no added details. Return a clean transparent RGBA PNG with a little clear space to either side.

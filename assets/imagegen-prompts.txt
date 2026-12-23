@@ -1,0 +1,28 @@
+Hakurei cover artwork
+
+Source: user-provided illustration, supplied in this conversation as codex-clipboard-qDrhPb.png.
+Unmodified reference: assets/hakurei-original.png.
+Processing: built-in image_gen image editing; retain the original character and drawing, remove the background, refine cutout edges. The original artist is not specified in the supplied material.
+Final asset: assets/hakurei-character.png (RGBA PNG; preserve alpha).
+
+Initial edit prompt
+
+Use case: background-extraction.
+Asset type: transparent PNG character illustration for the Hakurei Chinese mathematics book template.
+Input image 1 is the EDIT TARGET, not a loose style reference.
+Primary request: carefully remove the background and lightly polish the supplied illustration while preserving the original character and drawing.
+Remove the entire turquoise floral panel, white outer background, black bamboo leaves and branches, and every floating pink/purple petal. Make all those areas genuinely transparent with an alpha channel, including the gaps between the hair, ribbons, sleeves and body. No white matte, no painted checkerboard, no replacement background.
+Preserve the same face, amber eyes, expression, pose, body proportions, dark brown hair, large red-and-white hair bow, red shrine-maiden outfit, detached white sleeves, golden-yellow neck ribbon, skirt, white frills, red stitching and zigzag embroidery. Retain the white paper streamers that belong to her accessory; remove the unrelated background foliage. Do not add jewelry, text, watermark, objects or new costume details.
+Polish only: refine ragged extraction edges and stray background contamination, improve line clarity gently, retain the hand-drawn watercolor/pencil texture and soft shading. Keep the original vermilion reds, ivory whites, warm gold and muted plum shadows; avoid oversaturation or plastic rendering.
+Framing: portrait cutout matching the original composition, from the top bow through the visible upper thighs. Preserve the visible anatomy; do not invent full legs or feet. Keep the entire bow, sleeves and skirt within the canvas with a small transparent safety margin; gently complete only the sleeve/paper tips cut off by the original side edges if needed. No close cropping of the bow.
+Output one high-resolution PNG, ideally about 1536 by 2048 pixels, with a genuine transparent background.
+
+Edge cleanup prompt
+
+Use case: background-extraction.
+Input image 1 is the already extracted character to EDIT with extremely high visual fidelity.
+Single targeted correction: finish cleaning the alpha cutout.
+Keep the character drawing exactly the same: same face, hair, pose, red-and-white costume, golden ribbon, sleeves, skirt, paper streamers, colors, textures and proportions.
+Remove every disconnected stray red, pink, grey or white speck left in the transparent area, especially beside the right sleeve, beside the waist, under the left sleeve and around hair gaps. Remove thin bright white/cyan extraction fringes outside the silhouette, while fully preserving the actual white fabric and paper. Background must be pure alpha zero; the inside of the character, including white clothes, should be solid opaque except for natural antialiased outer edges. Do not introduce a white matte or checkerboard.
+Add a small transparent safety margin around the top bow and both sleeves; complete only any missing tiny sleeve/paper tips at the side boundary so they fit cleanly on the canvas. Keep the lower upper-thigh crop as in this image. Do not invent feet or change the composition.
+Produce one polished transparent RGBA PNG suitable for placing on a warm ivory book cover. No shadows, no background, no leaves, no petals, no text, no added decorative elements.

@@ -1,0 +1,16 @@
+Hakurei ink-only transparent line art
+
+Mode: built-in image_gen edit.
+Input: assets/hakurei-lineart.png.
+Output: assets/hakurei-lineart-transparent.png.
+The previous line-art image is preserved.
+
+Prompt
+
+Use case: background-extraction.
+Input image 1 is an existing monochrome ink drawing to edit, NOT a reference for a new drawing.
+Task: produce an INK-ONLY TRANSPARENT PNG. Remove the white paper and ALL white/light fill from the drawing, including every enclosed area INSIDE the character (face, skin, eyes' whites, hair, bows, sleeves, skirt, frills and paper streamers). Transparency is required INSIDE the subject, not merely outside its silhouette.
+Keep only the existing dark warm-plum ink strokes as opaque/antialiased pixels. Everything between those strokes must have alpha = 0. A checkerboard placed behind the result must be visible through the entire uninked face, hair and clothing, exactly as through empty space outside the figure.
+Do not redraw, restyle, recolor, move, crop or resize the existing strokes. Preserve facial expression, line weight, pose, proportions, framing, all costume and embroidery details exactly. No new shading, no white or grey paint anywhere, no white silhouette mask. Remove all isolated colored/white background debris.
+This is a linework transparency / white-to-alpha operation, similar to lifting just the ink off a sheet of paper. Retain smooth partially transparent antialiasing along the ink edges, not pale matte halos.
+Output a genuine transparent RGBA PNG with the same composition. Do not paint a checkerboard, white background, grey backdrop or new content into the image.

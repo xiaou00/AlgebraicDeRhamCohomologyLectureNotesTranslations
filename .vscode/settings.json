@@ -1,0 +1,6 @@
+{
+  "tinymist.fontPaths": ["${workspaceFolder}/fonts"],
+  "tinymist.rootPath": "${workspaceFolder}",
+  "tinymist.exportPdf": "never",
+  "files.associations": {"*.typ": "typst"}
+}

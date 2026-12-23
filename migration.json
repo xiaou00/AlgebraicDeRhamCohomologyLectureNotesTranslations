@@ -1,0 +1,15 @@
+{
+  "template": "Hakurei",
+  "compiler": "Typst 0.15.1",
+  "source": "/home/xiaou0/LaTeXs/Motive",
+  "migrated_at": "2026-10-20T22:43:29.854687+03:00",
+  "source_sha256": {
+    "main.tex": "ef16867f9fa56080d51fba9ef3c3efea9e6df46b78199e00cb70a259613b7de2",
+    "hakurei.cls": "c8482469e6c8b4437d2b45ce69b267e347f172eba40822a268f160f7161809a1",
+    "config/book-info.tex": "2d72d1b7fb0bcf5a02e41689147658cd7055271dcf23419a6dfdcd7080c23620",
+    "config/math.tex": "4882a87c562c1278d72caa95146f8d755c78e40cda5f037f7fe772106483c0c4",
+    "chapters/01.tex": "a4db6e87ffd9d39e2bd850c7a281791d8fc7c8d078d1f07b107ca5e34f9ec953",
+    "references.bib": "477d0be4897f1f0794f251ce4d2cd857caf4533cff482dd2a13a6a65ce258f5f"
+  },
+  "note": "独立迁移副本；不与 LaTeX 原稿自动同步。"
+}
