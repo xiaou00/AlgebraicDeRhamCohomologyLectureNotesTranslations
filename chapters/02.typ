@@ -19,7 +19,7 @@
 #definition[
   设 $R$ 为环. $Dcat(R)$ 是一个具有任意余极限的稳定 $oo$-范畴. 作为余完备的稳定 $oo$-范畴, 它由一个指定的#term("紧对象", "compact object") $gen$ 生成. 此外, 给定一个环同构
   $ pi_0Map(gen, gen) simeq R^opp, $
-  且对任意 $d in ZZ without {0}$, 均有 $pi_0Map(Sigma^d gen, gen) = 0$.
+  且对任意 $d in ZZ without {0}$, 均有 $pi_0Map(Sigma^d gen, gen) = 0$.#footnote[(译注) 在通常的链复形模型中, 可取 $gen = R[0]$, 即将左正则模 $R$ 集中在第 $0$ 次. 由于左 $R$-模 $R$ 的自同态均由右乘给出, 故其自同态环为 $R^opp$.]
 ] <def-derived-infinity-category>
 
 我们不妨逐一解释上述条件. 所谓#term[稳定 $oo$-范畴][stable $oo$-category], 即一个具有所有推出和拉回的带点 $oo$-范畴 $cal(C)$, 使得#term("悬挂函子", "suspension functor")
@@ -28,7 +28,7 @@ $ Sigma(X) := colim(0 <- X -> 0) $
 $ Omega(X) := lim(0 -> X <- 0) $
 互为拟逆.#footnote[(译注) 原文在 $Omega(X)$ 的定义中也写作 $0 <- X -> 0$. 此处应取 $0 -> X <- 0$ 的极限.] 因此我们也记 $Sigma^(-1) (X) := Omega(X)$, 从而对任意 $d in ZZ$ 都可定义 $Sigma^d (X)$.
 
-由上述公理可以推出 $cal(C)$ 是加性范畴, 尽管这一点并不显然. 关于这一结论以及下文用到的稳定 $oo$-范畴的基本性质, 均可参见 Lurie 的 _Higher Algebra_. 正是由于加性, $pi_0Map(gen, gen)$ 自然地具有环结构, 因而才谈得上指定它与 $R^opp$ 之间的环同构.
+由上述公理可以推出 $h cal(C)$ 是加性范畴, 尽管这一点并不显然. 关于这一结论以及下文用到的稳定 $oo$-范畴的基本性质, 均可参见 Lurie 的 _Higher Algebra_. 正是由于加性, $pi_0Map(gen, gen)$ 自然地具有环结构, 因而才谈得上指定它与 $R^opp$ 之间的环同构.
 
 此外, $cal(C)$ 中的交换方块是拉回方块当且仅当它是推出方块. 由此可见, 稳定性的公理十分对称, 它使得某些有限余极限图表同时也是对偶的有限极限图表. 事实上, 由于任意有限余极限均可由推出及始对象构造, 而任意有限极限均可由拉回及终对象构造, 故在某种意义下, 这两类构造可以相互表出.
 
